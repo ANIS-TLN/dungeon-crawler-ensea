@@ -9,7 +9,7 @@
 
 # ===== CONFIGURATION =====
 # ⚠️ MODIFIE CES LIGNES AVEC TES VRAIES INFORMATIONS !
-GITHUB_USERNAME="ton_username"
+GITHUB_USERNAME="ANIS-TLN"
 REPO_NAME="dungeon-crawler-ensea"
 
 # ===== NE MODIFIE PAS EN-DESSOUS =====
@@ -27,7 +27,6 @@ if ! command -v git &> /dev/null; then
     echo "❌ Git n'est pas installé. Installe-le d'abord !"
     exit 1
 fi
-
 # Vérifier que l'utilisateur a modifié le script
 if [ "$GITHUB_USERNAME" = "ton_username" ]; then
     echo "❌ Tu dois d'abord modifier GITHUB_USERNAME et REPO_NAME dans ce script !"
