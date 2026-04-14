@@ -1,0 +1,12 @@
+TTTTTTTTTTTT
+T          T
+T TT R T R T
+T  T   T   T
+TT T TTT T T
+T  R T   T T
+T TT T TTT T
+T    P   R T
+T R TT P   T
+T P  R   RPT
+T   TP P   E
+TTTTTTTTTTTT
